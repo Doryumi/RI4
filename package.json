@@ -1,0 +1,15 @@
+{
+  "name": "ri4",
+  "version": "1.0.0",
+  "description": "Projeto de teste do módulo RI4Module",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ri4module": "git+https://github.com/SEU_USUARIO/RI4Module.git"
+  },
+  "author": "",
+  "license": "ISC"
+}
